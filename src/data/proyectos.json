@@ -1,5 +1,61 @@
 [
   {
+    "id": "don-tono-survivors",
+    "title": "DON TOÑO SURVIVORS",
+    "featured": true,
+    "category": "juegos",
+    "context": {
+      "es": "Desarrollo de Videojuegos",
+      "en": "Game Development"
+    },
+    "description": {
+      "es": "Don Toño Survivors es un survivor-like en el que el jugador debe defender un ecosistema asediado por plantas mutantes. La experiencia se desarrolla por instancias, llevando al jugador a cambiar constantemente entre distintas variaciones de escenarios, cada una con sus propios enemigos. Durante la partida, puede adquirir papas y canjearlas por objetos en la tienda para fortalecerse.",
+      "en": "Don Toño Survivors is a survivor-like game in which the player must defend an ecosystem overrun by mutant plants. The experience is structured around instances, constantly moving the player between different scenario variations, each with its own enemies. During each run, the player can collect potatoes and exchange them for items in the shop to become stronger."
+    },
+    "tags": [
+      "Unity",
+      "C#",
+      "Game Design",
+      "Level Design",
+      "Gameplay Systems",
+      "Game Loop"
+    ],
+    "media": [
+      {
+        "type": "image",
+        "url": "/Assets/Proyectos/Don%20Tono/01.png",
+        "filename": "SCREENSHOT_01.PNG"
+      },
+      {
+        "type": "image",
+        "url": "/Assets/Proyectos/Don%20Tono/02.png",
+        "filename": "SCREENSHOT_02.PNG"
+      },
+      {
+        "type": "image",
+        "url": "/Assets/Proyectos/Don%20Tono/03.png",
+        "filename": "SCREENSHOT_03.PNG"
+      },
+      {
+        "type": "image",
+        "url": "/Assets/Proyectos/Don%20Tono/04.png",
+        "filename": "SCREENSHOT_04.PNG"
+      }
+    ],
+    "orientation": "right",
+    "secondaryButton": {
+      "text": {
+        "es": "DEMO",
+        "en": "DEMO"
+      },
+      "href": "https://imjustsandie.itch.io/don-tonio-survivors"
+    },
+    "role": {
+      "es": "Estuve a la cabeza del proyecto, encargándome tanto de la integración y la parte técnica como del diseño del videojuego. Diseñé el game loop, la estructura de las instancias, la progresión del jugador y el sistema de tienda, además de coordinar las decisiones que dieron forma a la experiencia completa.",
+      "en": "I led the project, taking responsibility for both its technical implementation and game design. I designed the game loop, instance structure, player progression, and shop system, while also coordinating the decisions that shaped the complete experience."
+    }
+  },
+  {
     "id": "whispers-in-letters",
     "title": "WHISPERS IN LETTERS",
     "featured": true,
@@ -60,19 +116,12 @@
       }
     ],
     "orientation": "left",
-    "primaryButton": {
-      "text": {
-        "es": "CÓDIGO FUENTE",
-        "en": "SOURCE CODE"
-      },
-      "href": "https://github.com/ImJustSandie/Whispers-In-Letters"
-    },
     "secondaryButton": {
       "text": {
-        "es": "PÁGINA WEB",
-        "en": "WEB PAGE"
+        "es": "DEMO",
+        "en": "DEMO"
       },
-      "href": "https://whispers-in-letters.vercel.app/"
+      "href": "https://imjustsandie.itch.io/whispers-in-letters"
     },
     "role": {
       "es": "Participé como programador principal y arquitecto de software del proyecto. Fui responsable del diseño e implementación de sistemas centrales, la gestión del repositorio y flujo de trabajo en GitHub, así como de la integración continua de las funcionalidades desarrolladas por el equipo. Además, brindé soporte técnico en Unity a otros desarrolladores, colaboré en la resolución de problemas durante el desarrollo y diseñé e implementé la página web oficial del proyecto.",
@@ -112,12 +161,12 @@
       }
     ],
     "orientation": "right",
-    "primaryButton": {
+    "secondaryButton": {
       "text": {
-        "es": "CÓDIGO FUENTE",
-        "en": "SOURCE CODE"
+        "es": "DEMO",
+        "en": "DEMO"
       },
-      "href": "https://github.com/ImJustSandie/Rikoman-Adventures"
+      "href": "https://drive.google.com/file/d/1xdssS5sARCfe1VZmlCE4DW7DgTGLou7V/view?usp=sharing"
     },
     "role": {
       "es": "Participé como desarrollador de videojuegos dentro de un equipo multidisciplinario, colaborando en el diseño de mecánicas y niveles, la programación de sistemas de gameplay en Unity y la integración de los elementos que conforman la experiencia móvil completa. El proyecto me permitió trabajar en un entorno de equipo real, aplicar principios de diseño de videojuegos móviles y desarrollar un producto jugable de principio a fin.",
@@ -160,10 +209,10 @@
       }
     ],
     "orientation": "left",
-    "primaryButton": {
+    "secondaryButton": {
       "text": {
-        "es": "CÓDIGO FUENTE",
-        "en": "SOURCE CODE"
+        "es": "DEMO",
+        "en": "DEMO"
       },
       "href": "https://github.com/ImJustSandie/Simulador-de-ResonadorMagnetico"
     },
@@ -238,19 +287,12 @@
       }
     ],
     "orientation": "left",
-    "primaryButton": {
-      "text": {
-        "es": "CÓDIGO FUENTE",
-        "en": "SOURCE CODE"
-      },
-      "href": "https://github.com/ImJustSandie/Sveliaty-Combat-System"
-    },
     "secondaryButton": {
       "text": {
         "es": "DEMO",
         "en": "DEMO"
       },
-      "href": "https://github.com/ImJustSandie/Sveliaty-Combat-System/releases/tag/Beta"
+      "href": "https://drive.google.com/file/d/152DEzIpa35j_sCOLTsumYnO_cwWXMl1T/view?usp=drive_link"
     },
     "role": {
       "es": "Participé como programador principal, arquitecto de software y diseñador de mecánicas. Mis responsabilidades incluyeron el diseño e implementación de sistemas de juego, la adaptación de las mecánicas del juego de mesa original a un entorno digital, el diseño de enemigos y encuentros, la planificación de la arquitectura técnica del proyecto, así como las labores de pruebas y control de calidad para garantizar la estabilidad y coherencia de la experiencia de juego.",
@@ -311,17 +353,10 @@
       "es": "Participé como programador principal, diseñador de mecánicas y arquitecto de software. Fui responsable del diseño e implementación de los sistemas principales de la aplicación, la definición de la arquitectura técnica y la integración de las funcionalidades necesarias para la experiencia de juego. Adicionalmente, realicé el despliegue de la plataforma web, su mantenimiento operativo y la implementación de mejoras y ajustes solicitados durante el evento Imaginatio XVIII, garantizando la estabilidad y disponibilidad del sistema para sus usuarios.",
       "en": "I participated as lead programmer, mechanics designer, and software architect. I was responsible for the design and implementation of the application's main systems, defining the technical architecture, and integrating the functionalities necessary for the gameplay experience. Additionally, I carried out the deployment of the web platform, its operational maintenance, and the implementation of improvements and adjustments requested during the Imaginatio XVIII event, ensuring the system's stability and availability for its users."
     },
-    "primaryButton": {
-      "text": {
-        "es": "CODIGO FUENTE",
-        "en": "SOURCE CODE"
-      },
-      "href": "https://github.com/ImJustSandie/Treegimon-Plantagochi-Web"
-    },
     "secondaryButton": {
       "text": {
-        "es": "PAGINA WEB",
-        "en": "WEB PAGE"
+        "es": "DEMO",
+        "en": "DEMO"
       },
       "href": "https://plantagochiweb.vercel.app/"
     }
@@ -423,10 +458,10 @@
       }
     ],
     "orientation": "left",
-    "primaryButton": {
+    "secondaryButton": {
       "text": {
-        "es": "CÓDIGO FUENTE",
-        "en": "SOURCE CODE"
+        "es": "DEMO",
+        "en": "DEMO"
       },
       "href": "https://github.com/Alejandrosandoval2003/MVC_dinogeek"
     },
@@ -496,10 +531,10 @@
       "Python"
     ],
     "orientation": "right",
-    "primaryButton": {
+    "secondaryButton": {
       "text": {
-        "es": "CÓDIGO FUENTE",
-        "en": "SOURCE CODE"
+        "es": "DEMO",
+        "en": "DEMO"
       },
       "href": "https://github.com/ImJustSandie/Herramientas"
     },
@@ -666,17 +701,10 @@
       }
     ],
     "orientation": "right",
-    "primaryButton": {
-      "text": {
-        "es": "CÓDIGO FUENTE",
-        "en": "SOURCE CODE"
-      },
-      "href": "https://github.com/ImJustSandie/ImJustSandie-s-Free-QR-Generator"
-    },
     "secondaryButton": {
       "text": {
-        "es": "PÁGINA WEB",
-        "en": "WEB PAGE"
+        "es": "DEMO",
+        "en": "DEMO"
       },
       "href": "https://imjustsandie.github.io/ImJustSandie-s-Free-QR-Generator"
     },
@@ -713,17 +741,10 @@
       }
     ],
     "orientation": "right",
-    "primaryButton": {
-      "text": {
-        "es": "CÓDIGO FUENTE",
-        "en": "SOURCE CODE"
-      },
-      "href": "https://github.com/ImJustSandie/Cursed-Color-Picker-Entry"
-    },
     "secondaryButton": {
       "text": {
-        "es": "PÁGINA WEB",
-        "en": "WEB PAGE"
+        "es": "DEMO",
+        "en": "DEMO"
       },
       "href": "https://imjustsandie.github.io/Cursed-Color-Picker-Entry"
     },

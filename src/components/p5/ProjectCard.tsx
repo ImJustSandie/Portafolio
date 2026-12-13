@@ -131,10 +131,22 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
             </button>
 
             {/* Visual del Modal - Carrusel */}
-            <div
-              className={`w-full md:w-1/2 aspect-video overflow-hidden relative border-2 md:border-4 cursor-pointer group ${isRed ? 'border-p5-white' : 'border-p5-black bg-p5-white'}`}
-              onClick={(e) => { e.stopPropagation(); setIsFullscreen(true); }}
-            >
+            <div className="relative w-full md:w-1/2 flex flex-wrap justify-center gap-2 overflow-visible [&>button]:static [&>button]:order-2 [&>button]:translate-x-0 [&>button]:translate-y-0">
+              {hasMultipleMedia && (
+                <button
+                  onClick={() => setCurrentMediaIndex((prev) => (prev === 0 ? allMedia.length - 1 : prev - 1))}
+                  aria-label="Previous image"
+                  style={{ position: 'static', transform: 'none' }}
+                  className={`absolute left-[-58px] top-1/2 -translate-y-1/2 z-30 min-w-[40px] min-h-[44px] w-10 sm:w-11 h-11 flex items-center justify-center font-display text-2xl border-4 transition-colors -skew-x-[6deg] active:scale-95 ${isRed ? 'bg-p5-white text-p5-black border-p5-black hover:bg-p5-red hover:text-p5-white' : 'bg-p5-black text-p5-white border-p5-white hover:bg-p5-red'}`}
+                >
+                        <span className="skew-x-[6px]">&lt;</span>
+                </button>
+              )}
+
+              <div
+                className={`order-1 w-full aspect-video overflow-hidden relative border-2 md:border-4 cursor-pointer group [&>button]:hidden ${isRed ? 'border-p5-white' : 'border-p5-black bg-p5-white'}`}
+                onClick={(e) => { e.stopPropagation(); setIsFullscreen(true); }}
+              >
               <div className={`absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity z-20 pointer-events-none flex items-center justify-center ${isRed ? 'bg-p5-white/10' : 'bg-p5-black/10'}`}>
                 <div className="bg-p5-black text-p5-white font-display text-xl px-3 py-1 border-2 border-p5-white -skew-x-[6deg] tracking-widest scale-90 group-hover:scale-100 transition-transform">
                   <span className="inline-block skew-x-[6deg]">AMPLIAR</span>
@@ -193,6 +205,18 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
             </div>
 
             {/* Botón de ver imágenes (solo mobile) */}
+              {hasMultipleMedia && (
+                <button
+                  onClick={() => setCurrentMediaIndex((prev) => (prev === allMedia.length - 1 ? 0 : prev + 1))}
+                  aria-label="Next image"
+                  style={{ position: 'static', transform: 'none' }}
+                  className={`absolute right-[-58px] top-1/2 -translate-y-1/2 z-30 min-w-[40px] min-h-[44px] w-10 sm:w-11 h-11 flex items-center justify-center font-display text-2xl border-4 transition-colors -skew-x-[6px] active:scale-95 ${isRed ? 'bg-p5-white text-p5-black border-p5-black hover:bg-p5-red hover:text-p5-white' : 'bg-p5-black text-p5-white border-p5-white hover:bg-p5-red'}`}
+                >
+                        <span className="skew-x-[6px]">&gt;</span>
+                </button>
+              )}
+            </div>
+
             <button
               onClick={() => setIsFullscreen(true)}
               className="md:hidden w-full min-h-[44px] flex items-center justify-center gap-2 font-display text-sm tracking-widest border-2 border-p5-white bg-p5-black text-p5-white hover:bg-p5-red shadow-[4px_4px_0_0_#E50012] active:scale-95 -skew-x-[6deg] transition-colors"

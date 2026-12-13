@@ -64,7 +64,7 @@ export const FeaturedProject: React.FC<FeaturedProjectProps> = ({
   return (
     <section className={`w-full relative pb-8 ${className}`}>
       <div
-        className={`relative w-full lg:w-[92%] xl:w-[90%] transition-all duration-300 overflow-x-clip ${
+        className={`relative w-full lg:w-[92%] xl:w-[90%] transition-all duration-300 overflow-visible ${
           isLeft
             ? 'lg:ml-[2%] xl:ml-[3%] mr-auto pr-1 md:pr-4 lg:pr-8'
             : 'lg:mr-[2%] xl:mr-[3%] ml-auto pl-1 md:pl-4 lg:pl-8'
@@ -72,7 +72,7 @@ export const FeaturedProject: React.FC<FeaturedProjectProps> = ({
       >
         <div
           className={`absolute -top-8 md:-top-10 z-30 pointer-events-none ${
-            isLeft ? '-left-1 md:-left-6' : '-right-1 md:-right-6 text-right'
+            isLeft ? 'left-0' : 'right-0 text-right'
           }`}
         >
           <div
@@ -152,17 +152,6 @@ export const FeaturedProject: React.FC<FeaturedProjectProps> = ({
                 </div>
               )}
 
-              <div className={`flex items-center px-2 ${isLeft ? 'justify-between' : 'justify-end'}`}>
-                <div
-                  className={`font-mono text-xs px-2 sm:px-3 py-1 border border-adaptive uppercase tracking-widest ${
-                    isLeft ? 'bg-p5-red text-p5-white -rotate-1' : 'bg-p5-white text-p5-black rotate-1'
-                  }`}
-                >
-                  <span className="lang-es">&gt; ARCHIVO:</span>
-                  <span className="lang-en">&gt; FILE:</span>{' '}
-                  {previewMedia[previewIndex]?.filename}
-                </div>
-              </div>
             </div>
 
             <div className={`lg:col-span-5 flex flex-col gap-4 md:gap-5 ${isLeft ? '' : 'lg:order-1'}`}>
@@ -270,7 +259,7 @@ export const FeaturedProject: React.FC<FeaturedProjectProps> = ({
               </div>
             ) : (
               <div
-                className="w-full md:w-1/2 aspect-video overflow-hidden relative border-2 md:border-4 border-p5-white cursor-pointer group"
+                className="w-full md:w-1/2 aspect-video overflow-visible relative border-2 md:border-4 border-p5-white cursor-pointer group [&>button:first-of-type]:left-[-58px] [&>button:nth-of-type(2)]:right-[-58px] [&>button]:z-30"
                 onClick={(e) => { e.stopPropagation(); setIsFullscreen(true); }}
               >
                 <div className="absolute inset-0 bg-p5-red/10 opacity-0 group-hover:opacity-100 transition-opacity z-20 pointer-events-none flex items-center justify-center">
@@ -295,12 +284,14 @@ export const FeaturedProject: React.FC<FeaturedProjectProps> = ({
                       <>
                         <button
                           onClick={(e) => { e.stopPropagation(); prevSlide(); }}
+                          style={{ left: 'calc(50% - 52px)', top: 'calc(100% + 8px)', transform: 'none' }}
                           className="absolute left-2 top-1/2 -translate-y-1/2 min-w-[44px] min-h-[44px] w-11 h-11 flex items-center justify-center font-display text-2xl border-4 transition-colors z-10 -skew-x-[6deg] active:scale-95 bg-p5-white text-p5-black border-p5-black hover:bg-p5-red hover:text-p5-white"
                         >
                           <span className="skew-x-[6deg]">‹</span>
                         </button>
                         <button
                           onClick={(e) => { e.stopPropagation(); nextSlide(); }}
+                          style={{ right: 'calc(50% - 52px)', top: 'calc(100% + 8px)', transform: 'none' }}
                           className="absolute right-2 top-1/2 -translate-y-1/2 min-w-[44px] min-h-[44px] w-11 h-11 flex items-center justify-center font-display text-2xl border-4 transition-colors z-10 -skew-x-[6deg] active:scale-95 bg-p5-white text-p5-black border-p5-black hover:bg-p5-red hover:text-p5-white"
                         >
                           <span className="skew-x-[6deg]">›</span>
@@ -426,8 +417,10 @@ export const FeaturedProject: React.FC<FeaturedProjectProps> = ({
                     e.stopPropagation();
                     prevSlide();
                   }}
-                  className="absolute inset-y-0 left-0 w-10 sm:w-16 md:w-24 flex items-center justify-center bg-transparent hover:bg-p5-red/20 text-p5-white transition-colors z-20 group"
+                  style={{ left: '-58px', top: '50%', bottom: 'auto', width: '44px', height: '44px', transform: 'translateY(-50%)' }}
+                  className="absolute flex items-center justify-center bg-p5-white text-p5-black border-4 border-p5-black hover:bg-p5-red hover:text-p5-white transition-colors z-20 group [&>svg]:hidden"
                 >
+                  <span className="font-display text-4xl leading-none">&lt;</span>
                   <svg className="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 group-hover:-translate-x-2 transition-transform drop-shadow-[2px_2px_0_#0F0F0F]" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M12.707 5.293a1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" />
                   </svg>
@@ -437,8 +430,10 @@ export const FeaturedProject: React.FC<FeaturedProjectProps> = ({
                     e.stopPropagation();
                     nextSlide();
                   }}
-                  className="absolute inset-y-0 right-0 w-10 sm:w-16 md:w-24 flex items-center justify-center bg-transparent hover:bg-p5-red/20 text-p5-white transition-colors z-20 group"
+                  style={{ right: '-58px', top: '50%', bottom: 'auto', width: '44px', height: '44px', transform: 'translateY(-50%)' }}
+                  className="absolute flex items-center justify-center bg-p5-white text-p5-black border-4 border-p5-black hover:bg-p5-red hover:text-p5-white transition-colors z-20 group [&>svg]:hidden"
                 >
+                  <span className="font-display text-4xl leading-none">&gt;</span>
                   <svg className="w-8 h-8 sm:w-12 sm:h-12 md:w-16 md:h-16 group-hover:translate-x-2 transition-transform drop-shadow-[2px_2px_0_#0F0F0F]" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" />
                   </svg>
