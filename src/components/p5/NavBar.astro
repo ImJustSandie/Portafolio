@@ -90,7 +90,7 @@ const { currentPath } = Astro.props;
   
   if (langToggleBtn) {
     langToggleBtn.addEventListener('click', () => {
-      const currentLang = document.documentElement.lang || 'es';
+      const currentLang = document.documentElement.lang || 'en';
       const newLang = currentLang === 'es' ? 'en' : 'es';
       
       document.documentElement.lang = newLang;

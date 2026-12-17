@@ -130,7 +130,7 @@
   /* CSS for Language Switching */
   html[lang="es"] .lang-en { display: none !important; }
   html[lang="en"] .lang-es { display: none !important; }
-  html:not([lang]) .lang-en { display: none !important; }
+  html:not([lang]) .lang-es { display: none !important; }
 
   /* Dual Lang Button Toggle Styles */
   html[lang="es"] .btn-esp {
