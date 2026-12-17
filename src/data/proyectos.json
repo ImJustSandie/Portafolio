@@ -129,6 +129,72 @@
     }
   },
   {
+    "id": "delivery-rush",
+    "title": "DELIVERY RUSH",
+    "featured": true,
+    "category": "juegos",
+    "context": {
+      "es": "Desarrollo de Videojuegos",
+      "en": "Game Development"
+    },
+    "description": {
+      "es": "Delivery Rush es un juego multijugador local (planificado para ser multijugador completo en el futuro) en el que los jugadores deben recolectar pedidos y llevarlos a un edificio central. Es una pequeña competencia para ver quién recolecta más pedidos durante el tiempo de juego, que son 2 minutos.",
+      "en": "Delivery Rush is a local multiplayer game (planned to be full multiplayer in the future) where players must collect orders and deliver them to a central building. It's a small competition to see who collects the most orders during the play time, which is 2 minutes."
+    },
+    "tags": [
+      "Unity",
+      "C#",
+      "Game Design",
+      "Multiplayer",
+      "Gameplay Systems",
+      "Game Loop"
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "/Assets/Proyectos/Delivery%20Rush/Delivery%20rush%20trailer.mp4",
+        "filename": "DELIVERY_RUSH_TRAILER.MP4"
+      },
+      {
+        "type": "image",
+        "url": "/Assets/Proyectos/Delivery%20Rush/01.png",
+        "filename": "SCREENSHOT_01.PNG"
+      },
+      {
+        "type": "image",
+        "url": "/Assets/Proyectos/Delivery%20Rush/02.png",
+        "filename": "SCREENSHOT_02.PNG"
+      },
+      {
+        "type": "image",
+        "url": "/Assets/Proyectos/Delivery%20Rush/03.png",
+        "filename": "SCREENSHOT_03.PNG"
+      },
+      {
+        "type": "image",
+        "url": "/Assets/Proyectos/Delivery%20Rush/04.png",
+        "filename": "SCREENSHOT_04.PNG"
+      },
+      {
+        "type": "image",
+        "url": "/Assets/Proyectos/Delivery%20Rush/05.png",
+        "filename": "SCREENSHOT_05.PNG"
+      }
+    ],
+    "orientation": "right",
+    "secondaryButton": {
+      "text": {
+        "es": "DEMO",
+        "en": "DEMO"
+      },
+      "href": "https://imjustsandie.itch.io/delivery-rush"
+    },
+    "role": {
+      "es": "Estuve a la cabeza del proyecto, encargándome del diseño e implementación de los sistemas de juego, el game loop y la mecánica principal de recolección y entrega de pedidos. También coordiné el diseño de niveles y la experiencia multijugador local, sentando las bases para una futura versión en línea completa.",
+      "en": "I led the project, responsible for the design and implementation of game systems, the game loop, and the core order collection and delivery mechanics. I also coordinated level design and the local multiplayer experience, laying the groundwork for a future full online version."
+    }
+  },
+  {
     "id": "rikoman-adventures",
     "title": "RIKOMAN ADVENTURES",
     "featured": true,
